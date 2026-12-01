@@ -1,0 +1,16 @@
+2026-12-01T01:41:13  START  symbol=DKS agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-01T01:41:14  CONFIG sha=dc1a65624670 git=2d922f0 gaps=0
+2026-12-01T01:42:07  DONE   macro_researcher  53.0s
+2026-12-01T01:42:20  DONE   fin_risk_analyst  66.5s
+2026-12-01T01:42:21  DONE   geo_legal_researcher  67.3s
+2026-12-01T01:42:27  DONE   growth_researcher  72.8s
+2026-12-01T01:42:44  DONE   sector_researcher  90.5s
+2026-12-01T01:43:12  DONE   quant_analyst  51.1s
+2026-12-01T01:43:14  DONE   value_researcher  120.6s
+2026-12-01T01:43:38  DONE   esg_analyst  71.8s
+2026-12-01T01:43:43  DONE   nonfin_risk_analyst  96.5s
+2026-12-01T01:44:06  DONE   alt_data_analyst  82.0s
+2026-12-01T01:44:11  DONE   short_analyst  109.5s
+2026-12-01T01:45:07  DONE   portfolio_strategist  56.0s
+2026-12-01T01:45:39  DONE   head_of_research  31.9s
+2026-12-01T01:45:39  END    elapsed=264.9s failures=none
