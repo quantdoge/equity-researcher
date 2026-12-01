@@ -1,0 +1,16 @@
+2026-12-01T01:26:37  START  symbol=CRWD agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-01T01:26:37  CONFIG sha=dc1a65624670 git=2d922f0 gaps=0
+2026-12-01T01:27:20  DONE   sector_researcher  43.0s
+2026-12-01T01:27:30  DONE   fin_risk_analyst  52.3s
+2026-12-01T01:27:37  DONE   macro_researcher  60.0s
+2026-12-01T01:27:39  DONE   geo_legal_researcher  62.1s
+2026-12-01T01:27:41  DONE   value_researcher  63.7s
+2026-12-01T01:27:56  DONE   growth_researcher  79.0s
+2026-12-01T01:28:15  DONE   quant_analyst  45.1s
+2026-12-01T01:28:17  DONE   nonfin_risk_analyst  57.1s
+2026-12-01T01:28:43  DONE   esg_analyst  63.9s
+2026-12-01T01:29:00  DONE   alt_data_analyst  79.0s
+2026-12-01T01:29:05  DONE   short_analyst  88.2s
+2026-12-01T01:30:13  DONE   portfolio_strategist  68.0s
+2026-12-01T01:30:51  DONE   head_of_research  37.3s
+2026-12-01T01:30:51  END    elapsed=253.7s failures=none
