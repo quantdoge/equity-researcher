@@ -1,0 +1,16 @@
+2026-12-01T01:35:23  START  symbol=LSCC agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-01T01:35:23  CONFIG sha=dc1a65624670 git=2d922f0 gaps=0
+2026-12-01T01:36:09  DONE   macro_researcher  46.0s
+2026-12-01T01:36:18  DONE   geo_legal_researcher  54.6s
+2026-12-01T01:36:24  DONE   growth_researcher  61.1s
+2026-12-01T01:36:35  DONE   sector_researcher  71.6s
+2026-12-01T01:36:37  DONE   fin_risk_analyst  74.1s
+2026-12-01T01:37:40  DONE   quant_analyst  82.0s
+2026-12-01T01:37:45  DONE   alt_data_analyst  67.5s
+2026-12-01T01:38:02  DONE   nonfin_risk_analyst  112.7s
+2026-12-01T01:38:07  DONE   short_analyst  102.1s
+2026-12-01T01:38:55  DONE   value_researcher  211.3s
+2026-12-01T01:39:16  DONE   esg_analyst  161.0s
+2026-12-01T01:40:16  DONE   portfolio_strategist  60.5s
+2026-12-01T01:41:28  DONE   head_of_research  72.0s
+2026-12-01T01:41:28  END    elapsed=365.1s failures=none
