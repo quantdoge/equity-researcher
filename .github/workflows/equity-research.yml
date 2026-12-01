@@ -37,17 +37,19 @@ jobs:
       max-parallel: 2         # sequential — also keeps OpenRouter rate limits in check
       matrix:
         ticker:
-          - HPQ
-          - ASTS
-          - QXO
-          - CHTR
-          - BSP
-          - NTNX
-          - LRCX
-          - SNDK
-          - ORCL
-          - MU
-          - DDOG
+          - BE
+          - ANT
+          - NET
+          - ZS
+          - PANW
+          - CRWD
+          - STX
+          - LSCC
+          - DKS
+          - LULU
+          - LVS
+          - BURL
+
  
 
     steps:
