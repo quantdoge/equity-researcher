@@ -1,0 +1,16 @@
+2026-12-01T01:51:06  START  symbol=BURL agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-01T01:51:07  CONFIG sha=dc1a65624670 git=2d922f0 gaps=0
+2026-12-01T01:52:23  DONE   sector_researcher  76.6s
+2026-12-01T01:52:26  DONE   macro_researcher  78.7s
+2026-12-01T01:52:26  DONE   fin_risk_analyst  79.2s
+2026-12-01T01:52:43  DONE   geo_legal_researcher  95.9s
+2026-12-01T01:52:49  DONE   growth_researcher  102.2s
+2026-12-01T01:53:19  DONE   value_researcher  132.0s
+2026-12-01T01:53:37  DONE   nonfin_risk_analyst  73.4s
+2026-12-01T01:53:43  DONE   alt_data_analyst  54.3s
+2026-12-01T01:54:14  DONE   quant_analyst  108.2s
+2026-12-01T01:54:56  DONE   short_analyst  150.1s
+2026-12-01T01:55:10  DONE   esg_analyst  147.2s
+2026-12-01T01:56:29  DONE   portfolio_strategist  79.3s
+2026-12-01T01:56:57  DONE   head_of_research  27.4s
+2026-12-01T01:56:57  END    elapsed=350.0s failures=none
