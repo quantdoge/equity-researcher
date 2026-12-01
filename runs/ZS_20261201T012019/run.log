@@ -1,0 +1,16 @@
+2026-12-01T01:20:19  START  symbol=ZS agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-01T01:20:20  CONFIG sha=dc1a65624670 git=2d922f0 gaps=0
+2026-12-01T01:20:54  DONE   fin_risk_analyst  34.0s
+2026-12-01T01:21:18  DONE   sector_researcher  58.7s
+2026-12-01T01:21:31  DONE   macro_researcher  71.4s
+2026-12-01T01:21:40  DONE   geo_legal_researcher  80.5s
+2026-12-01T01:21:42  DONE   growth_researcher  82.1s
+2026-12-01T01:22:06  DONE   quant_analyst  48.1s
+2026-12-01T01:22:09  DONE   value_researcher  109.6s
+2026-12-01T01:22:12  DONE   nonfin_risk_analyst  78.5s
+2026-12-01T01:22:23  DONE   alt_data_analyst  40.8s
+2026-12-01T01:22:55  DONE   short_analyst  83.4s
+2026-12-01T01:23:03  DONE   esg_analyst  83.2s
+2026-12-01T01:24:01  DONE   portfolio_strategist  58.1s
+2026-12-01T01:24:21  DONE   head_of_research  19.0s
+2026-12-01T01:24:21  END    elapsed=241.0s failures=none
