@@ -1,0 +1,16 @@
+2026-12-02T16:43:00  START  symbol=CPRT agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-02T16:43:00  CONFIG sha=dc1a65624670 git=396b811 gaps=0
+2026-12-02T16:43:57  DONE   geo_legal_researcher  56.8s
+2026-12-02T16:43:57  DONE   fin_risk_analyst  56.9s
+2026-12-02T16:44:07  DONE   macro_researcher  66.9s
+2026-12-02T16:44:10  DONE   growth_researcher  69.5s
+2026-12-02T16:44:46  DONE   value_researcher  105.8s
+2026-12-02T16:44:53  DONE   nonfin_risk_analyst  56.5s
+2026-12-02T16:45:08  DONE   sector_researcher  128.1s
+2026-12-02T16:45:16  DONE   quant_analyst  79.3s
+2026-12-02T16:45:25  DONE   esg_analyst  75.3s
+2026-12-02T16:46:03  DONE   short_analyst  116.4s
+2026-12-02T16:46:36  DONE   alt_data_analyst  109.8s
+2026-12-02T16:47:52  DONE   portfolio_strategist  75.9s
+2026-12-02T16:48:17  DONE   head_of_research  25.0s
+2026-12-02T16:48:17  END    elapsed=316.7s failures=none
