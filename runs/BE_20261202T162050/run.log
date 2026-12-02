@@ -1,0 +1,16 @@
+2026-12-02T16:20:50  START  symbol=BE agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-02T16:20:51  CONFIG sha=dc1a65624670 git=396b811 gaps=0
+2026-12-02T16:21:17  DONE   sector_researcher  26.2s
+2026-12-02T16:21:44  DONE   geo_legal_researcher  53.3s
+2026-12-02T16:22:07  DONE   growth_researcher  76.6s
+2026-12-02T16:22:17  DONE   value_researcher  86.0s
+2026-12-02T16:22:23  DONE   fin_risk_analyst  92.6s
+2026-12-02T16:22:26  DONE   macro_researcher  95.6s
+2026-12-02T16:22:48  DONE   quant_analyst  64.0s
+2026-12-02T16:22:53  DONE   nonfin_risk_analyst  96.0s
+2026-12-02T16:23:13  DONE   alt_data_analyst  49.2s
+2026-12-02T16:23:17  DONE   short_analyst  70.0s
+2026-12-02T16:23:28  DONE   esg_analyst  70.8s
+2026-12-02T16:24:32  DONE   portfolio_strategist  64.4s
+2026-12-02T16:25:17  DONE   head_of_research  44.6s
+2026-12-02T16:25:17  END    elapsed=266.0s failures=none
