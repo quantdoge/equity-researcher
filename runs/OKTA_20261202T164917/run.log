@@ -1,0 +1,16 @@
+2026-12-02T16:49:17  START  symbol=OKTA agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-02T16:49:18  CONFIG sha=dc1a65624670 git=396b811 gaps=0
+2026-12-02T16:50:06  DONE   macro_researcher  48.0s
+2026-12-02T16:50:15  DONE   growth_researcher  57.0s
+2026-12-02T16:50:23  DONE   sector_researcher  65.3s
+2026-12-02T16:50:51  DONE   geo_legal_researcher  93.6s
+2026-12-02T16:50:54  DONE   fin_risk_analyst  96.1s
+2026-12-02T16:51:00  DONE   value_researcher  101.9s
+2026-12-02T16:51:23  DONE   nonfin_risk_analyst  77.0s
+2026-12-02T16:51:24  DONE   quant_analyst  69.7s
+2026-12-02T16:52:00  DONE   alt_data_analyst  66.5s
+2026-12-02T16:52:08  DONE   esg_analyst  76.5s
+2026-12-02T16:52:09  DONE   short_analyst  106.0s
+2026-12-02T16:53:12  DONE   portfolio_strategist  63.0s
+2026-12-02T16:53:53  DONE   head_of_research  41.6s
+2026-12-02T16:53:54  END    elapsed=275.9s failures=none
