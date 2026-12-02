@@ -1,0 +1,16 @@
+2026-12-02T16:34:17  START  symbol=SNAP agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-02T16:34:18  CONFIG sha=dc1a65624670 git=396b811 gaps=0
+2026-12-02T16:34:56  DONE   fin_risk_analyst  38.5s
+2026-12-02T16:35:09  DONE   sector_researcher  51.5s
+2026-12-02T16:35:20  DONE   geo_legal_researcher  62.0s
+2026-12-02T16:35:43  DONE   quant_analyst  33.8s
+2026-12-02T16:35:55  DONE   nonfin_risk_analyst  58.5s
+2026-12-02T16:36:13  DONE   value_researcher  115.1s
+2026-12-02T16:36:28  DONE   macro_researcher  130.0s
+2026-12-02T16:36:29  DONE   growth_researcher  131.4s
+2026-12-02T16:36:36  DONE   alt_data_analyst  40.7s
+2026-12-02T16:37:05  DONE   short_analyst  105.5s
+2026-12-02T16:37:09  DONE   esg_analyst  85.3s
+2026-12-02T16:38:33  DONE   portfolio_strategist  84.5s
+2026-12-02T16:39:03  DONE   head_of_research  30.3s
+2026-12-02T16:39:03  END    elapsed=285.4s failures=none
