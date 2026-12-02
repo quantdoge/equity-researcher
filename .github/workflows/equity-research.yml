@@ -38,17 +38,16 @@ jobs:
       matrix:
         ticker:
           - BE
-          - ANT
-          - NET
-          - ZS
-          - PANW
-          - CRWD
-          - STX
-          - LSCC
-          - DKS
-          - LULU
-          - LVS
-          - BURL
+          - CBRS
+          - SMMT
+          - MTZ
+          - SNAP
+          - RBRK
+          - CAH
+          - CPRT
+          - OKTA
+          - CNC
+          - RIVN
 
  
 
