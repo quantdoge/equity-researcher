@@ -1,0 +1,16 @@
+2026-12-02T16:27:28  START  symbol=SMMT agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-02T16:27:29  CONFIG sha=dc1a65624670 git=396b811 gaps=0
+2026-12-02T16:28:23  DONE   macro_researcher  54.0s
+2026-12-02T16:28:26  DONE   fin_risk_analyst  56.5s
+2026-12-02T16:28:46  DONE   nonfin_risk_analyst  23.1s
+2026-12-02T16:28:49  DONE   growth_researcher  80.1s
+2026-12-02T16:28:49  DONE   geo_legal_researcher  80.3s
+2026-12-02T16:29:03  DONE   sector_researcher  94.3s
+2026-12-02T16:29:30  DONE   quant_analyst  64.4s
+2026-12-02T16:29:41  DONE   value_researcher  131.8s
+2026-12-02T16:29:51  DONE   esg_analyst  62.0s
+2026-12-02T16:29:56  DONE   alt_data_analyst  67.3s
+2026-12-02T16:30:20  DONE   short_analyst  93.7s
+2026-12-02T16:31:46  DONE   portfolio_strategist  85.8s
+2026-12-02T16:32:11  DONE   head_of_research  25.9s
+2026-12-02T16:32:11  END    elapsed=282.5s failures=none
