@@ -1,0 +1,16 @@
+2026-12-02T16:50:50  START  symbol=CNC agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-02T16:50:50  CONFIG sha=dc1a65624670 git=396b811 gaps=0
+2026-12-02T16:51:53  DONE   growth_researcher  62.5s
+2026-12-02T16:52:10  DONE   macro_researcher  79.9s
+2026-12-02T16:52:23  DONE   fin_risk_analyst  92.6s
+2026-12-02T16:52:29  DONE   value_researcher  99.1s
+2026-12-02T16:52:38  DONE   sector_researcher  107.6s
+2026-12-02T16:52:53  DONE   geo_legal_researcher  122.8s
+2026-12-02T16:53:21  DONE   alt_data_analyst  43.3s
+2026-12-02T16:53:23  DONE   quant_analyst  72.6s
+2026-12-02T16:53:27  DONE   short_analyst  64.2s
+2026-12-02T16:53:42  DONE   esg_analyst  72.8s
+2026-12-02T16:53:55  DONE   nonfin_risk_analyst  121.7s
+2026-12-02T16:55:12  DONE   portfolio_strategist  77.0s
+2026-12-02T16:55:40  DONE   head_of_research  28.2s
+2026-12-02T16:55:40  END    elapsed=289.6s failures=none
