@@ -1,0 +1,16 @@
+2026-12-02T16:41:48  START  symbol=CAH agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-02T16:41:48  CONFIG sha=dc1a65624670 git=396b811 gaps=0
+2026-12-02T16:42:27  DONE   fin_risk_analyst  38.5s
+2026-12-02T16:42:34  DONE   geo_legal_researcher  45.2s
+2026-12-02T16:42:45  DONE   sector_researcher  56.7s
+2026-12-02T16:43:15  DONE   growth_researcher  85.9s
+2026-12-02T16:43:24  DONE   quant_analyst  50.6s
+2026-12-02T16:43:43  DONE   nonfin_risk_analyst  75.7s
+2026-12-02T16:43:50  DONE   macro_researcher  121.5s
+2026-12-02T16:44:11  DONE   value_researcher  142.6s
+2026-12-02T16:44:20  DONE   alt_data_analyst  55.7s
+2026-12-02T16:45:23  DONE   short_analyst  157.4s
+2026-12-02T16:46:15  DONE   esg_analyst  180.0s
+2026-12-02T16:46:42  DONE   portfolio_strategist  27.9s
+2026-12-02T16:47:09  DONE   head_of_research  26.6s
+2026-12-02T16:47:09  END    elapsed=320.5s failures=none
