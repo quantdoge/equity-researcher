@@ -1,0 +1,16 @@
+2026-12-05T11:47:03  START  symbol=CRWV agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-05T11:47:03  CONFIG sha=dc1a65624670 git=f1788ff gaps=0
+2026-12-05T11:47:39  DONE   fin_risk_analyst  35.8s
+2026-12-05T11:47:46  DONE   sector_researcher  42.8s
+2026-12-05T11:47:53  DONE   macro_researcher  49.9s
+2026-12-05T11:48:01  DONE   geo_legal_researcher  57.0s
+2026-12-05T11:48:18  DONE   quant_analyst  32.1s
+2026-12-05T11:48:19  DONE   growth_researcher  75.5s
+2026-12-05T11:48:34  DONE   value_researcher  90.4s
+2026-12-05T11:48:44  DONE   alt_data_analyst  25.5s
+2026-12-05T11:49:10  DONE   esg_analyst  69.2s
+2026-12-05T11:49:19  DONE   short_analyst  85.2s
+2026-12-05T11:49:19  DONE   nonfin_risk_analyst  99.5s
+2026-12-05T11:50:04  DONE   portfolio_strategist  45.4s
+2026-12-05T11:50:45  DONE   head_of_research  41.1s
+2026-12-05T11:50:45  END    elapsed=221.9s failures=none
