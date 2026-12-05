@@ -37,18 +37,18 @@ jobs:
       max-parallel: 2         # sequential — also keeps OpenRouter rate limits in check
       matrix:
         ticker:
-          - BE
+          - S
+          - DOCU
+          - FTNT
+          - AKAM
+          - ULTA
           - CBRS
-          - SMMT
-          - MTZ
-          - SNAP
-          - RBRK
-          - CAH
-          - CPRT
-          - OKTA
-          - CNC
+          - CRWV
+          - NBIS
+          - CLS
+          - IONQ
           - RIVN
-
+          - NVDA
  
 
     steps:
