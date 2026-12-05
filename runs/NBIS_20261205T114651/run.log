@@ -1,0 +1,16 @@
+2026-12-05T11:46:51  START  symbol=NBIS agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-05T11:46:52  CONFIG sha=dc1a65624670 git=f1788ff gaps=0
+2026-12-05T11:47:42  DONE   fin_risk_analyst  50.4s
+2026-12-05T11:47:43  DONE   macro_researcher  51.7s
+2026-12-05T11:47:44  DONE   sector_researcher  52.1s
+2026-12-05T11:47:56  DONE   value_researcher  64.2s
+2026-12-05T11:47:58  DONE   geo_legal_researcher  66.1s
+2026-12-05T11:48:29  DONE   growth_researcher  96.9s
+2026-12-05T11:48:30  DONE   nonfin_risk_analyst  47.5s
+2026-12-05T11:48:57  DONE   quant_analyst  73.6s
+2026-12-05T11:49:09  DONE   esg_analyst  73.1s
+2026-12-05T11:49:21  DONE   alt_data_analyst  83.2s
+2026-12-05T11:49:34  DONE   short_analyst  109.9s
+2026-12-05T11:50:18  DONE   portfolio_strategist  44.2s
+2026-12-05T11:50:47  DONE   head_of_research  28.7s
+2026-12-05T11:50:47  END    elapsed=234.9s failures=none
