@@ -1,0 +1,16 @@
+2026-12-05T11:41:08  START  symbol=CBRS agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-05T11:41:08  CONFIG sha=dc1a65624670 git=f1788ff gaps=0
+2026-12-05T11:41:52  DONE   macro_researcher  43.5s
+2026-12-05T11:41:54  DONE   geo_legal_researcher  45.9s
+2026-12-05T11:42:12  DONE   growth_researcher  63.0s
+2026-12-05T11:42:15  DONE   value_researcher  66.8s
+2026-12-05T11:42:19  DONE   sector_researcher  71.0s
+2026-12-05T11:42:51  DONE   quant_analyst  56.5s
+2026-12-05T11:42:59  DONE   fin_risk_analyst  110.3s
+2026-12-05T11:43:07  DONE   esg_analyst  51.2s
+2026-12-05T11:43:10  DONE   alt_data_analyst  50.5s
+2026-12-05T11:43:12  DONE   nonfin_risk_analyst  79.6s
+2026-12-05T11:43:34  DONE   short_analyst  82.6s
+2026-12-05T11:44:07  DONE   portfolio_strategist  33.0s
+2026-12-05T11:44:40  DONE   head_of_research  33.0s
+2026-12-05T11:44:40  END    elapsed=211.8s failures=none
