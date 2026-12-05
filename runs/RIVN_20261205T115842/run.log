@@ -1,0 +1,16 @@
+2026-12-05T11:58:42  START  symbol=RIVN agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-05T11:58:43  CONFIG sha=dc1a65624670 git=f1788ff gaps=0
+2026-12-05T11:59:26  DONE   sector_researcher  42.7s
+2026-12-05T11:59:32  DONE   geo_legal_researcher  49.0s
+2026-12-05T11:59:40  DONE   macro_researcher  57.3s
+2026-12-05T11:59:44  DONE   fin_risk_analyst  60.4s
+2026-12-05T12:00:04  DONE   value_researcher  80.7s
+2026-12-05T12:00:06  DONE   growth_researcher  83.3s
+2026-12-05T12:00:10  DONE   quant_analyst  38.0s
+2026-12-05T12:00:25  DONE   nonfin_risk_analyst  59.4s
+2026-12-05T12:00:57  DONE   esg_analyst  73.4s
+2026-12-05T12:01:06  DONE   alt_data_analyst  61.9s
+2026-12-05T12:01:10  DONE   short_analyst  89.7s
+2026-12-05T12:02:05  DONE   portfolio_strategist  54.9s
+2026-12-05T12:02:36  DONE   head_of_research  31.4s
+2026-12-05T12:02:36  END    elapsed=233.3s failures=none
