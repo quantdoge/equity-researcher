@@ -1,0 +1,16 @@
+2026-12-05T11:40:53  START  symbol=ULTA agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-05T11:40:53  CONFIG sha=dc1a65624670 git=f1788ff gaps=0
+2026-12-05T11:41:32  DONE   sector_researcher  38.9s
+2026-12-05T11:41:34  DONE   geo_legal_researcher  40.1s
+2026-12-05T11:41:46  DONE   growth_researcher  52.4s
+2026-12-05T11:41:49  DONE   macro_researcher  54.8s
+2026-12-05T11:41:53  DONE   fin_risk_analyst  59.2s
+2026-12-05T11:42:16  DONE   value_researcher  82.5s
+2026-12-05T11:42:26  DONE   quant_analyst  52.8s
+2026-12-05T11:42:43  DONE   nonfin_risk_analyst  70.3s
+2026-12-05T11:42:59  DONE   esg_analyst  70.6s
+2026-12-05T11:43:02  DONE   short_analyst  75.7s
+2026-12-05T11:43:08  DONE   alt_data_analyst  75.6s
+2026-12-05T11:44:09  DONE   portfolio_strategist  60.8s
+2026-12-05T11:44:23  DONE   head_of_research  13.6s
+2026-12-05T11:44:23  END    elapsed=209.4s failures=none
