@@ -1,0 +1,16 @@
+2026-12-08T04:32:43  START  symbol=AKAM agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-08T04:32:43  CONFIG sha=dc1a65624670 git=87929b7 gaps=0
+2026-12-08T04:33:36  DONE   sector_researcher  52.5s
+2026-12-08T04:33:41  DONE   geo_legal_researcher  58.1s
+2026-12-08T04:33:42  DONE   fin_risk_analyst  58.9s
+2026-12-08T04:33:50  DONE   growth_researcher  66.6s
+2026-12-08T04:34:05  DONE   macro_researcher  82.3s
+2026-12-08T04:34:23  DONE   quant_analyst  42.2s
+2026-12-08T04:34:27  DONE   nonfin_risk_analyst  51.0s
+2026-12-08T04:34:42  DONE   esg_analyst  52.6s
+2026-12-08T04:34:55  DONE   value_researcher  132.1s
+2026-12-08T04:35:03  DONE   short_analyst  80.8s
+2026-12-08T04:35:33  DONE   alt_data_analyst  87.6s
+2026-12-08T04:36:20  DONE   portfolio_strategist  47.1s
+2026-12-08T04:37:11  DONE   head_of_research  50.5s
+2026-12-08T04:37:11  END    elapsed=267.6s failures=none
