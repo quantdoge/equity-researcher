@@ -1,0 +1,16 @@
+2026-12-08T03:49:46  START  symbol=CHTR agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-08T03:49:46  CONFIG sha=dc1a65624670 git=87929b7 gaps=0
+2026-12-08T03:50:34  DONE   growth_researcher  48.2s
+2026-12-08T03:50:36  DONE   sector_researcher  50.5s
+2026-12-08T03:50:44  DONE   macro_researcher  57.6s
+2026-12-08T03:51:05  DONE   fin_risk_analyst  78.7s
+2026-12-08T03:51:40  DONE   quant_analyst  63.8s
+2026-12-08T03:52:01  DONE   value_researcher  135.1s
+2026-12-08T03:52:06  DONE   geo_legal_researcher  140.2s
+2026-12-08T03:52:13  DONE   short_analyst  89.9s
+2026-12-08T03:52:45  DONE   alt_data_analyst  65.2s
+2026-12-08T03:52:53  DONE   esg_analyst  108.7s
+2026-12-08T03:53:25  DONE   nonfin_risk_analyst  171.1s
+2026-12-08T03:54:05  DONE   portfolio_strategist  39.4s
+2026-12-08T03:54:55  DONE   head_of_research  50.3s
+2026-12-08T03:54:55  END    elapsed=309.1s failures=none
