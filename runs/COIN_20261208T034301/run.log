@@ -1,0 +1,16 @@
+2026-12-08T03:43:01  START  symbol=COIN agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-08T03:43:01  CONFIG sha=dc1a65624670 git=87929b7 gaps=0
+2026-12-08T03:43:54  DONE   growth_researcher  52.6s
+2026-12-08T03:43:57  DONE   fin_risk_analyst  55.9s
+2026-12-08T03:44:15  DONE   value_researcher  73.6s
+2026-12-08T03:44:17  DONE   sector_researcher  76.2s
+2026-12-08T03:44:25  DONE   macro_researcher  84.2s
+2026-12-08T03:44:26  DONE   geo_legal_researcher  85.2s
+2026-12-08T03:44:53  DONE   quant_analyst  56.1s
+2026-12-08T03:45:06  DONE   nonfin_risk_analyst  72.2s
+2026-12-08T03:45:07  DONE   alt_data_analyst  42.1s
+2026-12-08T03:45:25  DONE   esg_analyst  68.0s
+2026-12-08T03:45:51  DONE   short_analyst  96.4s
+2026-12-08T03:46:37  DONE   portfolio_strategist  45.4s
+2026-12-08T03:47:29  DONE   head_of_research  52.7s
+2026-12-08T03:47:29  END    elapsed=268.3s failures=none
