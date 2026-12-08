@@ -1,0 +1,16 @@
+2026-12-08T04:12:02  START  symbol=RBRK agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-08T04:12:03  CONFIG sha=dc1a65624670 git=87929b7 gaps=0
+2026-12-08T04:13:06  DONE   fin_risk_analyst  63.1s
+2026-12-08T04:13:10  DONE   geo_legal_researcher  67.0s
+2026-12-08T04:13:16  DONE   sector_researcher  73.5s
+2026-12-08T04:13:18  DONE   macro_researcher  74.8s
+2026-12-08T04:13:18  DONE   growth_researcher  75.0s
+2026-12-08T04:13:40  DONE   value_researcher  96.9s
+2026-12-08T04:13:44  DONE   esg_analyst  26.0s
+2026-12-08T04:14:06  DONE   alt_data_analyst  48.4s
+2026-12-08T04:14:24  DONE   nonfin_risk_analyst  77.5s
+2026-12-08T04:14:36  DONE   quant_analyst  85.7s
+2026-12-08T04:14:59  DONE   short_analyst  102.9s
+2026-12-08T04:16:06  DONE   portfolio_strategist  66.6s
+2026-12-08T04:16:39  DONE   head_of_research  33.3s
+2026-12-08T04:16:39  END    elapsed=276.4s failures=none
