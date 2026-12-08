@@ -1,0 +1,16 @@
+2026-12-08T04:52:21  START  symbol=IONQ agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-08T04:52:21  CONFIG sha=dc1a65624670 git=87929b7 gaps=0
+2026-12-08T04:53:23  DONE   growth_researcher  62.0s
+2026-12-08T04:53:24  DONE   value_researcher  62.8s
+2026-12-08T04:53:27  DONE   fin_risk_analyst  65.6s
+2026-12-08T04:53:28  DONE   macro_researcher  67.6s
+2026-12-08T04:53:33  DONE   sector_researcher  72.3s
+2026-12-08T04:53:33  DONE   geo_legal_researcher  72.6s
+2026-12-08T04:53:56  DONE   quant_analyst  32.4s
+2026-12-08T04:54:16  DONE   alt_data_analyst  42.9s
+2026-12-08T04:54:21  DONE   nonfin_risk_analyst  57.8s
+2026-12-08T04:54:38  DONE   short_analyst  71.6s
+2026-12-08T04:54:55  DONE   esg_analyst  86.2s
+2026-12-08T04:55:55  DONE   portfolio_strategist  60.0s
+2026-12-08T04:56:31  DONE   head_of_research  36.6s
+2026-12-08T04:56:31  END    elapsed=250.4s failures=none
