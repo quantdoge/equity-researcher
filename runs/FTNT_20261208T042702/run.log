@@ -1,0 +1,16 @@
+2026-12-08T04:27:02  START  symbol=FTNT agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-08T04:27:02  CONFIG sha=dc1a65624670 git=87929b7 gaps=0
+2026-12-08T04:27:41  DONE   fin_risk_analyst  38.2s
+2026-12-08T04:27:50  DONE   sector_researcher  47.3s
+2026-12-08T04:27:52  DONE   macro_researcher  49.5s
+2026-12-08T04:28:01  DONE   growth_researcher  59.0s
+2026-12-08T04:28:15  DONE   geo_legal_researcher  72.9s
+2026-12-08T04:28:59  DONE   nonfin_risk_analyst  78.5s
+2026-12-08T04:29:00  DONE   quant_analyst  70.0s
+2026-12-08T04:29:13  DONE   alt_data_analyst  57.5s
+2026-12-08T04:29:17  DONE   esg_analyst  75.4s
+2026-12-08T04:29:31  DONE   short_analyst  98.7s
+2026-12-08T04:29:51  DONE   value_researcher  169.1s
+2026-12-08T04:30:43  DONE   portfolio_strategist  51.1s
+2026-12-08T04:31:14  DONE   head_of_research  31.7s
+2026-12-08T04:31:14  END    elapsed=252.0s failures=none
