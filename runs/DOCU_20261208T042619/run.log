@@ -1,0 +1,16 @@
+2026-12-08T04:26:19  START  symbol=DOCU agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-08T04:26:20  CONFIG sha=dc1a65624670 git=87929b7 gaps=0
+2026-12-08T04:27:11  DONE   macro_researcher  50.7s
+2026-12-08T04:27:12  DONE   sector_researcher  52.1s
+2026-12-08T04:27:14  DONE   growth_researcher  53.7s
+2026-12-08T04:27:15  DONE   geo_legal_researcher  55.3s
+2026-12-08T04:27:26  DONE   fin_risk_analyst  65.7s
+2026-12-08T04:27:54  DONE   quant_analyst  41.8s
+2026-12-08T04:28:07  DONE   alt_data_analyst  41.6s
+2026-12-08T04:28:32  DONE   value_researcher  131.9s
+2026-12-08T04:28:35  DONE   esg_analyst  79.9s
+2026-12-08T04:28:39  DONE   nonfin_risk_analyst  88.7s
+2026-12-08T04:28:53  DONE   short_analyst  99.5s
+2026-12-08T04:29:47  DONE   portfolio_strategist  54.2s
+2026-12-08T04:30:18  DONE   head_of_research  30.5s
+2026-12-08T04:30:18  END    elapsed=238.0s failures=none
