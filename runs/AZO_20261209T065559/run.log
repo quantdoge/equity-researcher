@@ -1,0 +1,16 @@
+2026-12-09T06:55:59  START  symbol=AZO agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-09T06:56:00  CONFIG sha=dc1a65624670 git=ecce9c2 gaps=0
+2026-12-09T06:56:40  DONE   sector_researcher  39.7s
+2026-12-09T06:57:07  DONE   fin_risk_analyst  66.9s
+2026-12-09T06:57:19  DONE   growth_researcher  78.6s
+2026-12-09T06:57:22  DONE   macro_researcher  81.6s
+2026-12-09T06:57:29  DONE   nonfin_risk_analyst  48.7s
+2026-12-09T06:57:46  DONE   geo_legal_researcher  106.0s
+2026-12-09T06:58:04  DONE   value_researcher  123.6s
+2026-12-09T06:58:33  DONE   quant_analyst  85.8s
+2026-12-09T06:58:45  DONE   short_analyst  85.7s
+2026-12-09T06:58:46  DONE   esg_analyst  84.1s
+2026-12-09T06:58:49  DONE   alt_data_analyst  80.0s
+2026-12-09T07:00:19  DONE   portfolio_strategist  90.9s
+2026-12-09T07:01:39  DONE   head_of_research  79.5s
+2026-12-09T07:01:39  END    elapsed=338.9s failures=none
