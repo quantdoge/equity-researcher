@@ -1,0 +1,16 @@
+2026-12-09T06:56:41  START  symbol=TOL agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-09T06:56:42  CONFIG sha=dc1a65624670 git=ecce9c2 gaps=0
+2026-12-09T06:57:32  DONE   macro_researcher  50.4s
+2026-12-09T06:57:39  DONE   geo_legal_researcher  56.9s
+2026-12-09T06:57:40  DONE   growth_researcher  58.3s
+2026-12-09T06:57:54  DONE   sector_researcher  72.4s
+2026-12-09T06:58:06  DONE   value_researcher  83.9s
+2026-12-09T06:58:32  DONE   fin_risk_analyst  110.3s
+2026-12-09T06:58:33  DONE   quant_analyst  54.0s
+2026-12-09T06:58:35  DONE   nonfin_risk_analyst  62.8s
+2026-12-09T06:58:48  DONE   alt_data_analyst  42.9s
+2026-12-09T06:58:53  DONE   short_analyst  73.1s
+2026-12-09T06:59:34  DONE   esg_analyst  99.5s
+2026-12-09T07:00:02  DONE   portfolio_strategist  28.8s
+2026-12-09T07:01:15  DONE   head_of_research  72.5s
+2026-12-09T07:01:15  END    elapsed=273.2s failures=none
