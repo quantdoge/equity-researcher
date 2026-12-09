@@ -1,0 +1,16 @@
+2026-12-09T07:03:26  START  symbol=W agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-09T07:03:27  CONFIG sha=dc1a65624670 git=ecce9c2 gaps=0
+2026-12-09T07:04:18  DONE   value_researcher  50.9s
+2026-12-09T07:04:35  DONE   macro_researcher  68.1s
+2026-12-09T07:04:37  DONE   geo_legal_researcher  70.2s
+2026-12-09T07:04:41  DONE   growth_researcher  73.7s
+2026-12-09T07:04:44  DONE   fin_risk_analyst  77.1s
+2026-12-09T07:04:58  DONE   quant_analyst  22.9s
+2026-12-09T07:05:21  DONE   sector_researcher  113.7s
+2026-12-09T07:05:52  DONE   nonfin_risk_analyst  93.7s
+2026-12-09T07:05:54  DONE   short_analyst  76.4s
+2026-12-09T07:06:10  DONE   alt_data_analyst  85.8s
+2026-12-09T07:07:10  DONE   esg_analyst  149.6s
+2026-12-09T07:08:28  DONE   portfolio_strategist  77.9s
+2026-12-09T07:09:17  DONE   head_of_research  48.5s
+2026-12-09T07:09:17  END    elapsed=349.8s failures=none
