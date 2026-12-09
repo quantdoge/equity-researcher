@@ -37,27 +37,14 @@ jobs:
       max-parallel: 2         # sequential — also keeps OpenRouter rate limits in check
       matrix:
         ticker:
-          - RBLX
-          - COIN
-          - CHTR
-          - MOD
-          - DASH
-          - SNDK
-          - BE
-          - TSLA
-          - SAIL
-          - RBRK
-          - OKTA
-          - S
-          - DOCU
-          - FTNT
-          - AKAM
-          - ULTA
-          - CBRS
-          - CRWV
-          - NBIS
-          - CLS
-          - IONQ
+          - APP
+          - OC
+          - SMMT
+          - JKHY
+          - AZO
+          - TOL
+          - W
+          - DDOG
  
 
     steps:
