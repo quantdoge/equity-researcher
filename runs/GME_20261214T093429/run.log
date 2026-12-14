@@ -1,0 +1,16 @@
+2026-12-14T09:34:29  START  symbol=GME agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-14T09:34:29  CONFIG sha=dc1a65624670 git=d1797ab gaps=0
+2026-12-14T09:35:07  DONE   geo_legal_researcher  37.4s
+2026-12-14T09:35:15  DONE   macro_researcher  45.9s
+2026-12-14T09:35:22  DONE   sector_researcher  52.9s
+2026-12-14T09:35:36  DONE   fin_risk_analyst  66.5s
+2026-12-14T09:35:44  DONE   quant_analyst  29.2s
+2026-12-14T09:35:46  DONE   growth_researcher  76.7s
+2026-12-14T09:35:53  DONE   value_researcher  83.2s
+2026-12-14T09:36:01  DONE   nonfin_risk_analyst  53.9s
+2026-12-14T09:36:30  DONE   alt_data_analyst  45.8s
+2026-12-14T09:36:34  DONE   short_analyst  72.0s
+2026-12-14T09:36:41  DONE   esg_analyst  64.8s
+2026-12-14T09:37:11  DONE   portfolio_strategist  30.3s
+2026-12-14T09:37:12  FAIL   head_of_research  0.6s  PaymentRequiredResponseError: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+2026-12-14T09:37:12  END    elapsed=162.4s failures=head_of_research
