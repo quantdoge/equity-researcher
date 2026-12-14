@@ -1,0 +1,16 @@
+2026-12-14T09:46:38  START  symbol=HAL agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-14T09:46:39  CONFIG sha=dc1a65624670 git=d1797ab gaps=0
+2026-12-14T09:46:58  FAIL   geo_legal_researcher  19.8s  PaymentRequiredResponseError: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+2026-12-14T09:47:01  FAIL   sector_researcher  22.5s  PaymentRequiredResponseError: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+2026-12-14T09:47:01  FAIL   quant_analyst  0.4s  PaymentRequiredResponseError: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+2026-12-14T09:47:02  FAIL   short_analyst  0.4s  PaymentRequiredResponseError: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+2026-12-14T09:47:03  FAIL   value_researcher  24.5s  PaymentRequiredResponseError: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+2026-12-14T09:47:03  FAIL   alt_data_analyst  0.4s  PaymentRequiredResponseError: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+2026-12-14T09:47:04  FAIL   macro_researcher  25.6s  PaymentRequiredResponseError: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+2026-12-14T09:47:37  DONE   fin_risk_analyst  58.7s
+2026-12-14T09:47:38  DONE   growth_researcher  58.9s
+2026-12-14T09:48:05  DONE   nonfin_risk_analyst  66.9s
+2026-12-14T09:48:12  DONE   esg_analyst  70.7s
+2026-12-14T09:48:45  DONE   portfolio_strategist  32.6s
+2026-12-14T09:48:45  FAIL   head_of_research  0.2s  PaymentRequiredResponseError: This request requires more credits, or fewer max_tokens. You requested up to 16000 tokens, but can only afford 2262. To increase, visit https://openrouter.ai/settings/credits and add more credits
+2026-12-14T09:48:45  END    elapsed=126.8s failures=sector_researcher,geo_legal_researcher,macro_researcher,value_researcher,quant_analyst,short_analyst,alt_data_analyst,head_of_research
