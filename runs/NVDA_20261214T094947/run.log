@@ -1,0 +1,16 @@
+2026-12-14T09:49:47  START  symbol=NVDA agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-14T09:49:47  CONFIG sha=dc1a65624670 git=d1797ab gaps=0
+2026-12-14T09:50:26  DONE   fin_risk_analyst  37.9s
+2026-12-14T09:50:30  DONE   geo_legal_researcher  42.4s
+2026-12-14T09:50:33  DONE   sector_researcher  45.7s
+2026-12-14T09:50:39  DONE   growth_researcher  51.0s
+2026-12-14T09:50:39  DONE   macro_researcher  51.4s
+2026-12-14T09:50:41  FAIL   alt_data_analyst  2.2s  PaymentRequiredResponseError: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+2026-12-14T09:50:46  FAIL   quant_analyst  16.4s  PaymentRequiredResponseError: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+2026-12-14T09:50:57  FAIL   nonfin_risk_analyst  31.6s  PaymentRequiredResponseError: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+2026-12-14T09:50:59  FAIL   esg_analyst  20.1s  PaymentRequiredResponseError: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+2026-12-14T09:50:59  FAIL   short_analyst  25.7s  PaymentRequiredResponseError: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+2026-12-14T09:51:11  DONE   value_researcher  83.8s
+2026-12-14T09:51:12  FAIL   portfolio_strategist  0.4s  PaymentRequiredResponseError: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+2026-12-14T09:51:12  FAIL   head_of_research  0.3s  PaymentRequiredResponseError: This request requires more credits, or fewer max_tokens. You requested up to 16000 tokens, but can only afford 1472. To increase, visit https://openrouter.ai/settings/credits and add more credits
+2026-12-14T09:51:12  END    elapsed=84.6s failures=nonfin_risk_analyst,quant_analyst,short_analyst,esg_analyst,alt_data_analyst,portfolio_strategist,head_of_research
