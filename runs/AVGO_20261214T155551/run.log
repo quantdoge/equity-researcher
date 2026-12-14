@@ -1,0 +1,16 @@
+2026-12-14T15:55:51  START  symbol=AVGO agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-14T15:55:52  CONFIG sha=dc1a65624670 git=e4acf0e gaps=0
+2026-12-14T15:56:29  DONE   sector_researcher  37.1s
+2026-12-14T15:56:31  DONE   fin_risk_analyst  39.0s
+2026-12-14T15:56:31  DONE   macro_researcher  39.4s
+2026-12-14T15:56:38  DONE   geo_legal_researcher  46.1s
+2026-12-14T15:56:40  DONE   growth_researcher  48.3s
+2026-12-14T15:56:49  DONE   value_researcher  56.7s
+2026-12-14T15:57:14  DONE   alt_data_analyst  33.7s
+2026-12-14T15:57:16  DONE   quant_analyst  45.4s
+2026-12-14T15:57:17  DONE   nonfin_risk_analyst  48.5s
+2026-12-14T15:57:27  DONE   esg_analyst  49.0s
+2026-12-14T15:57:40  DONE   short_analyst  68.7s
+2026-12-14T15:58:15  DONE   portfolio_strategist  35.0s
+2026-12-14T15:58:47  DONE   head_of_research  31.8s
+2026-12-14T15:58:47  END    elapsed=174.9s failures=none
