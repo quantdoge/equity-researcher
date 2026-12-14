@@ -1,0 +1,16 @@
+2026-12-14T09:22:38  START  symbol=UAL agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-14T09:22:39  CONFIG sha=dc1a65624670 git=d1797ab gaps=0
+2026-12-14T09:23:23  DONE   macro_researcher  44.7s
+2026-12-14T09:23:27  DONE   sector_researcher  48.2s
+2026-12-14T09:23:56  DONE   value_researcher  76.9s
+2026-12-14T09:24:00  DONE   quant_analyst  32.7s
+2026-12-14T09:24:01  DONE   geo_legal_researcher  82.3s
+2026-12-14T09:24:24  DONE   growth_researcher  105.0s
+2026-12-14T09:24:26  DONE   nonfin_risk_analyst  62.0s
+2026-12-14T09:24:28  DONE   fin_risk_analyst  109.5s
+2026-12-14T09:24:40  DONE   alt_data_analyst  39.2s
+2026-12-14T09:25:00  DONE   short_analyst  64.3s
+2026-12-14T09:25:19  DONE   esg_analyst  79.7s
+2026-12-14T09:25:59  DONE   portfolio_strategist  40.1s
+2026-12-14T09:26:00  FAIL   head_of_research  0.5s  PaymentRequiredResponseError: This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+2026-12-14T09:26:00  END    elapsed=201.3s failures=head_of_research
