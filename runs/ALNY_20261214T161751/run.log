@@ -1,0 +1,16 @@
+2026-12-14T16:17:51  START  symbol=ALNY agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-14T16:17:51  CONFIG sha=dc1a65624670 git=e4acf0e gaps=0
+2026-12-14T16:18:41  DONE   macro_researcher  49.4s
+2026-12-14T16:18:43  DONE   geo_legal_researcher  51.3s
+2026-12-14T16:18:50  DONE   sector_researcher  58.5s
+2026-12-14T16:18:51  DONE   growth_researcher  59.5s
+2026-12-14T16:19:16  DONE   value_researcher  84.7s
+2026-12-14T16:19:31  DONE   quant_analyst  48.1s
+2026-12-14T16:19:34  DONE   nonfin_risk_analyst  53.1s
+2026-12-14T16:19:38  DONE   fin_risk_analyst  106.4s
+2026-12-14T16:20:07  DONE   alt_data_analyst  50.6s
+2026-12-14T16:20:08  DONE   short_analyst  78.1s
+2026-12-14T16:21:08  DONE   esg_analyst  137.2s
+2026-12-14T16:21:58  DONE   portfolio_strategist  49.7s
+2026-12-14T16:22:22  DONE   head_of_research  24.4s
+2026-12-14T16:22:22  END    elapsed=270.9s failures=none
