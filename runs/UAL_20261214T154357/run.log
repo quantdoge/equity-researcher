@@ -1,0 +1,16 @@
+2026-12-14T15:43:57  START  symbol=UAL agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-14T15:43:58  CONFIG sha=dc1a65624670 git=e4acf0e gaps=0
+2026-12-14T15:44:27  DONE   fin_risk_analyst  28.0s
+2026-12-14T15:44:42  DONE   sector_researcher  43.9s
+2026-12-14T15:44:49  DONE   macro_researcher  50.4s
+2026-12-14T15:44:54  DONE   growth_researcher  55.1s
+2026-12-14T15:45:16  DONE   nonfin_risk_analyst  49.5s
+2026-12-14T15:45:22  DONE   quant_analyst  39.4s
+2026-12-14T15:45:45  DONE   geo_legal_researcher  106.3s
+2026-12-14T15:45:47  DONE   esg_analyst  53.5s
+2026-12-14T15:46:51  DONE   value_researcher  172.3s
+2026-12-14T15:46:56  DONE   short_analyst  127.2s
+2026-12-14T15:47:02  DONE   alt_data_analyst  106.0s
+2026-12-14T15:47:40  DONE   portfolio_strategist  37.6s
+2026-12-14T15:48:40  DONE   head_of_research  60.2s
+2026-12-14T15:48:40  END    elapsed=281.5s failures=none
