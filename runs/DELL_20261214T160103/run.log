@@ -1,0 +1,16 @@
+2026-12-14T16:01:03  START  symbol=DELL agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-14T16:01:04  CONFIG sha=dc1a65624670 git=e4acf0e gaps=0
+2026-12-14T16:01:47  DONE   macro_researcher  42.8s
+2026-12-14T16:01:51  DONE   fin_risk_analyst  47.1s
+2026-12-14T16:01:52  DONE   geo_legal_researcher  47.9s
+2026-12-14T16:02:19  DONE   growth_researcher  75.3s
+2026-12-14T16:02:24  DONE   quant_analyst  32.6s
+2026-12-14T16:02:29  DONE   nonfin_risk_analyst  42.0s
+2026-12-14T16:02:31  DONE   sector_researcher  87.5s
+2026-12-14T16:03:04  DONE   alt_data_analyst  40.1s
+2026-12-14T16:03:04  DONE   short_analyst  72.1s
+2026-12-14T16:03:30  DONE   esg_analyst  70.9s
+2026-12-14T16:03:31  DONE   value_researcher  146.6s
+2026-12-14T16:04:07  DONE   portfolio_strategist  36.4s
+2026-12-14T16:04:24  DONE   head_of_research  17.5s
+2026-12-14T16:04:24  END    elapsed=200.6s failures=none
