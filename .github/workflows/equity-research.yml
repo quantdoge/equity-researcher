@@ -37,15 +37,18 @@ jobs:
       max-parallel: 2         # sequential — also keeps OpenRouter rate limits in check
       matrix:
         ticker:
-          - APP
-          - OC
-          - SMMT
-          - JKHY
-          - AZO
-          - TOL
-          - W
-          - DDOG
- 
+          - UAL
+          - SHOP
+          - LSCC
+          - RIVN
+          - AVGO
+          - GME
+          - DELL
+          - PR
+          - APA
+          - HAL
+          - NVDA
+          - ALNY
 
     steps:
       - uses: actions/checkout@v4
