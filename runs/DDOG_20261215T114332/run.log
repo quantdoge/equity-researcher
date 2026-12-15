@@ -1,0 +1,16 @@
+2026-12-15T11:43:32  START  symbol=DDOG agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-15T11:43:33  CONFIG sha=dc1a65624670 git=00aa426 gaps=0
+2026-12-15T11:44:08  DONE   fin_risk_analyst  34.7s
+2026-12-15T11:44:25  DONE   growth_researcher  51.7s
+2026-12-15T11:44:26  DONE   macro_researcher  53.3s
+2026-12-15T11:44:29  DONE   sector_researcher  56.6s
+2026-12-15T11:44:41  DONE   geo_legal_researcher  68.4s
+2026-12-15T11:44:49  DONE   value_researcher  76.4s
+2026-12-15T11:45:07  DONE   quant_analyst  42.3s
+2026-12-15T11:45:23  DONE   nonfin_risk_analyst  75.7s
+2026-12-15T11:45:25  DONE   esg_analyst  55.9s
+2026-12-15T11:45:26  DONE   alt_data_analyst  45.1s
+2026-12-15T11:45:39  DONE   short_analyst  72.7s
+2026-12-15T11:46:58  DONE   portfolio_strategist  79.6s
+2026-12-15T11:47:25  DONE   head_of_research  26.8s
+2026-12-15T11:47:25  END    elapsed=232.4s failures=none
