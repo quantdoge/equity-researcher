@@ -1,0 +1,16 @@
+2026-12-15T12:08:23  START  symbol=EXPE agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-15T12:08:23  CONFIG sha=dc1a65624670 git=00aa426 gaps=0
+2026-12-15T12:09:02  DONE   macro_researcher  38.3s
+2026-12-15T12:09:09  DONE   sector_researcher  45.9s
+2026-12-15T12:09:21  DONE   fin_risk_analyst  58.0s
+2026-12-15T12:09:24  DONE   geo_legal_researcher  60.3s
+2026-12-15T12:09:33  DONE   growth_researcher  69.3s
+2026-12-15T12:09:40  DONE   value_researcher  76.5s
+2026-12-15T12:09:54  DONE   quant_analyst  45.2s
+2026-12-15T12:10:15  DONE   nonfin_risk_analyst  73.6s
+2026-12-15T12:10:23  DONE   alt_data_analyst  50.7s
+2026-12-15T12:10:40  DONE   esg_analyst  76.5s
+2026-12-15T12:11:09  DONE   short_analyst  107.6s
+2026-12-15T12:11:45  DONE   portfolio_strategist  35.8s
+2026-12-15T12:12:05  DONE   head_of_research  20.0s
+2026-12-15T12:12:05  END    elapsed=221.5s failures=none
