@@ -1,0 +1,16 @@
+2026-12-15T11:49:22  START  symbol=PCG agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-15T11:49:22  CONFIG sha=dc1a65624670 git=00aa426 gaps=0
+2026-12-15T11:50:10  DONE   growth_researcher  47.5s
+2026-12-15T11:50:14  DONE   value_researcher  51.5s
+2026-12-15T11:50:14  DONE   fin_risk_analyst  51.7s
+2026-12-15T11:50:25  DONE   macro_researcher  62.6s
+2026-12-15T11:50:26  DONE   geo_legal_researcher  63.1s
+2026-12-15T11:50:36  DONE   sector_researcher  73.5s
+2026-12-15T11:50:45  DONE   quant_analyst  30.7s
+2026-12-15T11:51:02  DONE   nonfin_risk_analyst  51.6s
+2026-12-15T11:51:12  DONE   alt_data_analyst  46.1s
+2026-12-15T11:51:31  DONE   short_analyst  76.7s
+2026-12-15T11:51:35  DONE   esg_analyst  70.0s
+2026-12-15T11:52:38  DONE   portfolio_strategist  62.5s
+2026-12-15T11:53:01  DONE   head_of_research  22.8s
+2026-12-15T11:53:01  END    elapsed=218.0s failures=none
