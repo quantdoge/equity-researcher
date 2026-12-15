@@ -37,18 +37,16 @@ jobs:
       max-parallel: 2         # sequential — also keeps OpenRouter rate limits in check
       matrix:
         ticker:
-          - UAL
-          - SHOP
-          - LSCC
-          - RIVN
-          - AVGO
-          - GME
-          - DELL
-          - PR
-          - APA
-          - HAL
-          - NVDA
-          - ALNY
+          - SKYD
+          - DDOG
+          - PCG
+          - INCY
+          - PFG
+          - TTWO
+          - BMY
+          - ENTG
+          - EXPE
+          - PDD
        
 
     steps:
