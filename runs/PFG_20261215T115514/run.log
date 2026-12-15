@@ -1,0 +1,16 @@
+2026-12-15T11:55:14  START  symbol=PFG agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-15T11:55:14  CONFIG sha=dc1a65624670 git=00aa426 gaps=0
+2026-12-15T11:56:12  DONE   fin_risk_analyst  57.7s
+2026-12-15T11:56:22  DONE   geo_legal_researcher  68.3s
+2026-12-15T11:56:26  DONE   sector_researcher  71.5s
+2026-12-15T11:56:47  DONE   quant_analyst  24.5s
+2026-12-15T11:56:52  DONE   nonfin_risk_analyst  40.5s
+2026-12-15T11:56:56  DONE   macro_researcher  102.0s
+2026-12-15T11:56:56  DONE   growth_researcher  102.3s
+2026-12-15T11:57:30  DONE   esg_analyst  43.1s
+2026-12-15T11:57:50  DONE   short_analyst  84.8s
+2026-12-15T11:57:54  DONE   alt_data_analyst  61.9s
+2026-12-15T11:58:01  DONE   value_researcher  166.6s
+2026-12-15T11:58:50  DONE   portfolio_strategist  49.0s
+2026-12-15T11:59:26  DONE   head_of_research  36.8s
+2026-12-15T11:59:27  END    elapsed=252.5s failures=none
