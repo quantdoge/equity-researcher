@@ -1,0 +1,16 @@
+2026-12-15T12:02:13  START  symbol=ENTG agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-15T12:02:13  CONFIG sha=dc1a65624670 git=00aa426 gaps=0
+2026-12-15T12:03:09  DONE   growth_researcher  55.5s
+2026-12-15T12:03:11  DONE   value_researcher  57.7s
+2026-12-15T12:03:13  DONE   macro_researcher  59.3s
+2026-12-15T12:03:13  DONE   sector_researcher  60.4s
+2026-12-15T12:03:29  DONE   fin_risk_analyst  75.5s
+2026-12-15T12:03:41  DONE   geo_legal_researcher  88.4s
+2026-12-15T12:03:54  DONE   alt_data_analyst  25.5s
+2026-12-15T12:04:30  DONE   quant_analyst  78.8s
+2026-12-15T12:04:31  DONE   short_analyst  78.7s
+2026-12-15T12:04:33  DONE   esg_analyst  80.0s
+2026-12-15T12:05:04  DONE   nonfin_risk_analyst  115.0s
+2026-12-15T12:06:51  DONE   portfolio_strategist  106.8s
+2026-12-15T12:07:33  DONE   head_of_research  42.2s
+2026-12-15T12:07:33  END    elapsed=319.8s failures=none
