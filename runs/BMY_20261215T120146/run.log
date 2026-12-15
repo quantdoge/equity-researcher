@@ -1,0 +1,16 @@
+2026-12-15T12:01:46  START  symbol=BMY agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-15T12:01:47  CONFIG sha=dc1a65624670 git=00aa426 gaps=0
+2026-12-15T12:02:25  DONE   sector_researcher  37.8s
+2026-12-15T12:02:33  DONE   fin_risk_analyst  46.5s
+2026-12-15T12:02:38  DONE   growth_researcher  51.5s
+2026-12-15T12:02:40  DONE   macro_researcher  52.9s
+2026-12-15T12:02:47  DONE   geo_legal_researcher  59.9s
+2026-12-15T12:02:54  DONE   value_researcher  67.4s
+2026-12-15T12:03:14  DONE   quant_analyst  40.2s
+2026-12-15T12:03:21  DONE   nonfin_risk_analyst  56.3s
+2026-12-15T12:03:27  DONE   alt_data_analyst  40.3s
+2026-12-15T12:04:06  DONE   short_analyst  87.2s
+2026-12-15T12:04:33  DONE   esg_analyst  113.1s
+2026-12-15T12:05:51  DONE   portfolio_strategist  78.0s
+2026-12-15T12:06:12  DONE   head_of_research  20.8s
+2026-12-15T12:06:12  END    elapsed=265.0s failures=none
