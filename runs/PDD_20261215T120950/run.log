@@ -1,0 +1,16 @@
+2026-12-15T12:09:50  START  symbol=PDD agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-15T12:09:51  CONFIG sha=dc1a65624670 git=00aa426 gaps=0
+2026-12-15T12:10:39  DONE   fin_risk_analyst  47.9s
+2026-12-15T12:10:42  DONE   macro_researcher  51.2s
+2026-12-15T12:10:46  DONE   sector_researcher  55.3s
+2026-12-15T12:10:46  DONE   geo_legal_researcher  55.6s
+2026-12-15T12:10:48  DONE   growth_researcher  57.7s
+2026-12-15T12:11:17  DONE   value_researcher  86.1s
+2026-12-15T12:11:27  DONE   quant_analyst  45.1s
+2026-12-15T12:11:40  DONE   alt_data_analyst  51.2s
+2026-12-15T12:11:45  DONE   esg_analyst  58.4s
+2026-12-15T12:11:49  DONE   short_analyst  63.4s
+2026-12-15T12:12:07  DONE   nonfin_risk_analyst  88.7s
+2026-12-15T12:12:41  DONE   portfolio_strategist  33.6s
+2026-12-15T12:13:01  DONE   head_of_research  19.6s
+2026-12-15T12:13:01  END    elapsed=190.1s failures=none
