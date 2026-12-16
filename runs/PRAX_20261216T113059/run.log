@@ -1,0 +1,16 @@
+2026-12-16T11:30:59  START  symbol=PRAX agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-16T11:30:59  CONFIG sha=dc1a65624670 git=711cffb gaps=0
+2026-12-16T11:31:49  DONE   growth_researcher  50.5s
+2026-12-16T11:32:29  DONE   geo_legal_researcher  90.1s
+2026-12-16T11:32:44  DONE   fin_risk_analyst  105.3s
+2026-12-16T11:33:02  DONE   nonfin_risk_analyst  72.7s
+2026-12-16T11:33:30  DONE   sector_researcher  151.4s
+2026-12-16T11:33:48  DONE   short_analyst  63.5s
+2026-12-16T11:33:52  DONE   macro_researcher  172.7s
+2026-12-16T11:34:04  DONE   esg_analyst  61.7s
+2026-12-16T11:34:47  DONE   alt_data_analyst  77.0s
+2026-12-16T11:41:27  DONE   quant_analyst  537.6s
+2026-12-16T11:43:29  FAIL   value_researcher  750.0s  TimeoutError: 
+2026-12-16T11:44:08  DONE   portfolio_strategist  39.1s
+2026-12-16T11:44:38  DONE   head_of_research  30.1s
+2026-12-16T11:44:38  END    elapsed=819.2s failures=value_researcher
