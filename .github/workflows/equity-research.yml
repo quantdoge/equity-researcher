@@ -37,16 +37,16 @@ jobs:
       max-parallel: 2         # sequential — also keeps OpenRouter rate limits in check
       matrix:
         ticker:
-          - SKYD
-          - DDOG
-          - PCG
-          - INCY
-          - PFG
-          - TTWO
-          - BMY
-          - ENTG
-          - EXPE
-          - PDD
+          - ORCL
+          - NET
+          - RBRK
+          - QNT
+          - PRAX
+          - CRCL
+          - AZO
+          - QXO
+          - SKHY
+          - JKHY
        
 
     steps:
