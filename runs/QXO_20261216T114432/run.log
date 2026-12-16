@@ -1,0 +1,16 @@
+2026-12-16T11:44:32  START  symbol=QXO agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-16T11:44:32  CONFIG sha=dc1a65624670 git=711cffb gaps=0
+2026-12-16T11:45:10  DONE   sector_researcher  37.3s
+2026-12-16T11:45:32  DONE   fin_risk_analyst  59.8s
+2026-12-16T11:45:35  DONE   geo_legal_researcher  62.7s
+2026-12-16T11:45:46  DONE   value_researcher  73.2s
+2026-12-16T11:45:56  DONE   growth_researcher  83.4s
+2026-12-16T11:46:06  DONE   nonfin_risk_analyst  56.7s
+2026-12-16T11:46:17  DONE   macro_researcher  104.2s
+2026-12-16T11:46:40  DONE   quant_analyst  67.4s
+2026-12-16T11:46:58  DONE   esg_analyst  71.8s
+2026-12-16T11:47:01  DONE   short_analyst  85.5s
+2026-12-16T11:48:16  DONE   alt_data_analyst  140.0s
+2026-12-16T11:48:56  DONE   portfolio_strategist  39.9s
+2026-12-16T11:49:24  DONE   head_of_research  28.1s
+2026-12-16T11:49:24  END    elapsed=291.6s failures=none
