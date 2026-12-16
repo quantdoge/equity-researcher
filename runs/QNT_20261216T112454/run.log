@@ -1,0 +1,16 @@
+2026-12-16T11:24:54  START  symbol=QNT agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-16T11:24:54  CONFIG sha=dc1a65624670 git=711cffb gaps=0
+2026-12-16T11:25:29  DONE   sector_researcher  34.9s
+2026-12-16T11:25:44  DONE   fin_risk_analyst  49.2s
+2026-12-16T11:25:50  DONE   value_researcher  55.5s
+2026-12-16T11:26:03  DONE   macro_researcher  68.2s
+2026-12-16T11:26:03  DONE   growth_researcher  68.2s
+2026-12-16T11:26:10  DONE   geo_legal_researcher  75.3s
+2026-12-16T11:26:26  DONE   nonfin_risk_analyst  56.7s
+2026-12-16T11:26:31  DONE   quant_analyst  46.7s
+2026-12-16T11:26:40  DONE   alt_data_analyst  37.0s
+2026-12-16T11:26:53  DONE   esg_analyst  50.6s
+2026-12-16T11:27:01  DONE   short_analyst  70.9s
+2026-12-16T11:27:54  DONE   portfolio_strategist  52.6s
+2026-12-16T11:28:29  DONE   head_of_research  35.7s
+2026-12-16T11:28:29  END    elapsed=214.7s failures=none
