@@ -1,0 +1,16 @@
+2026-12-18T17:28:53  START  symbol=CRDO agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-18T17:28:54  CONFIG sha=dc1a65624670 git=a9473c0 gaps=0
+2026-12-18T17:29:26  DONE   sector_researcher  32.9s
+2026-12-18T17:29:32  DONE   fin_risk_analyst  37.8s
+2026-12-18T17:29:45  DONE   macro_researcher  51.5s
+2026-12-18T17:29:50  DONE   value_researcher  56.0s
+2026-12-18T17:29:54  DONE   growth_researcher  60.5s
+2026-12-18T17:30:11  DONE   geo_legal_researcher  77.2s
+2026-12-18T17:30:27  DONE   nonfin_risk_analyst  60.6s
+2026-12-18T17:30:30  DONE   quant_analyst  58.5s
+2026-12-18T17:30:30  DONE   alt_data_analyst  35.9s
+2026-12-18T17:30:53  DONE   esg_analyst  63.6s
+2026-12-18T17:31:02  DONE   short_analyst  76.5s
+2026-12-18T17:31:57  DONE   portfolio_strategist  55.2s
+2026-12-18T17:32:23  DONE   head_of_research  26.1s
+2026-12-18T17:32:23  END    elapsed=209.4s failures=none
