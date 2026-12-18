@@ -1,0 +1,16 @@
+2026-12-18T17:47:55  START  symbol=ARM agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-18T17:47:56  CONFIG sha=dc1a65624670 git=a9473c0 gaps=0
+2026-12-18T17:48:49  DONE   geo_legal_researcher  53.3s
+2026-12-18T17:48:50  DONE   fin_risk_analyst  54.4s
+2026-12-18T17:48:56  DONE   sector_researcher  60.5s
+2026-12-18T17:48:57  DONE   macro_researcher  61.3s
+2026-12-18T17:49:22  DONE   growth_researcher  86.4s
+2026-12-18T17:49:28  DONE   value_researcher  92.0s
+2026-12-18T17:49:39  DONE   nonfin_risk_analyst  50.4s
+2026-12-18T17:49:48  DONE   quant_analyst  58.0s
+2026-12-18T17:50:08  DONE   esg_analyst  70.6s
+2026-12-18T17:50:28  DONE   alt_data_analyst  66.0s
+2026-12-18T17:50:51  DONE   short_analyst  114.5s
+2026-12-18T17:51:43  DONE   portfolio_strategist  52.6s
+2026-12-18T17:52:16  DONE   head_of_research  32.5s
+2026-12-18T17:52:16  END    elapsed=260.2s failures=none
