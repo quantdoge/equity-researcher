@@ -1,0 +1,16 @@
+2026-12-18T17:28:51  START  symbol=ALAB agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-18T17:28:52  CONFIG sha=dc1a65624670 git=a9473c0 gaps=0
+2026-12-18T17:29:32  DONE   macro_researcher  40.2s
+2026-12-18T17:29:37  DONE   fin_risk_analyst  45.4s
+2026-12-18T17:29:46  DONE   growth_researcher  54.4s
+2026-12-18T17:30:08  DONE   sector_researcher  76.6s
+2026-12-18T17:30:08  DONE   value_researcher  76.5s
+2026-12-18T17:30:09  DONE   geo_legal_researcher  76.8s
+2026-12-18T17:30:22  DONE   quant_analyst  45.0s
+2026-12-18T17:30:46  DONE   nonfin_risk_analyst  73.9s
+2026-12-18T17:30:52  DONE   alt_data_analyst  43.6s
+2026-12-18T17:31:27  DONE   esg_analyst  79.1s
+2026-12-18T17:33:01  DONE   short_analyst  194.4s
+2026-12-18T17:33:37  DONE   portfolio_strategist  35.8s
+2026-12-18T17:33:55  DONE   head_of_research  18.1s
+2026-12-18T17:33:55  END    elapsed=302.9s failures=none
