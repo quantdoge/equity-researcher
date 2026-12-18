@@ -37,16 +37,16 @@ jobs:
       max-parallel: 2         # sequential — also keeps OpenRouter rate limits in check
       matrix:
         ticker:
-          - ORCL
-          - NET
-          - RBRK
-          - QNT
-          - PRAX
-          - CRCL
-          - AZO
-          - QXO
-          - SKHY
-          - JKHY
+          - CRDO
+          - ALAB
+          - SITM
+          - ASTS
+          - ARM
+          - LEN
+          - SPOT
+          - ACN
+          - CMG
+          - FDS
        
 
     steps:
