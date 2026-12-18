@@ -1,0 +1,16 @@
+2026-12-18T20:49:14  START  symbol=FDS agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-18T20:49:15  CONFIG sha=dc1a65624670 git=a9473c0 gaps=0
+2026-12-18T20:50:08  DONE   fin_risk_analyst  52.9s
+2026-12-18T20:50:18  DONE   value_researcher  63.3s
+2026-12-18T20:50:26  DONE   geo_legal_researcher  71.1s
+2026-12-18T20:50:35  DONE   macro_researcher  80.1s
+2026-12-18T20:50:35  DONE   growth_researcher  80.0s
+2026-12-18T20:50:53  DONE   sector_researcher  98.6s
+2026-12-18T20:50:57  DONE   nonfin_risk_analyst  49.2s
+2026-12-18T20:51:00  DONE   quant_analyst  42.2s
+2026-12-18T20:51:11  DONE   short_analyst  44.8s
+2026-12-18T20:51:21  DONE   alt_data_analyst  45.7s
+2026-12-18T20:51:47  DONE   esg_analyst  72.2s
+2026-12-18T20:52:14  DONE   portfolio_strategist  27.3s
+2026-12-18T20:52:31  DONE   head_of_research  16.4s
+2026-12-18T20:52:31  END    elapsed=196.1s failures=none
