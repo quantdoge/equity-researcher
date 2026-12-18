@@ -1,0 +1,16 @@
+2026-12-18T20:42:30  START  symbol=CMG agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-18T20:42:31  CONFIG sha=dc1a65624670 git=a9473c0 gaps=0
+2026-12-18T20:43:15  DONE   geo_legal_researcher  43.9s
+2026-12-18T20:43:16  DONE   sector_researcher  45.8s
+2026-12-18T20:43:25  DONE   growth_researcher  53.8s
+2026-12-18T20:43:26  DONE   fin_risk_analyst  55.4s
+2026-12-18T20:43:30  DONE   macro_researcher  58.9s
+2026-12-18T20:43:38  DONE   value_researcher  67.2s
+2026-12-18T20:44:16  DONE   quant_analyst  59.7s
+2026-12-18T20:44:22  DONE   alt_data_analyst  52.6s
+2026-12-18T20:44:42  DONE   short_analyst  77.6s
+2026-12-18T20:44:49  DONE   esg_analyst  83.3s
+2026-12-18T20:45:14  DONE   nonfin_risk_analyst  119.3s
+2026-12-18T20:46:07  DONE   portfolio_strategist  53.3s
+2026-12-18T20:46:24  DONE   head_of_research  17.0s
+2026-12-18T20:46:24  END    elapsed=233.6s failures=none
