@@ -1,0 +1,16 @@
+2026-12-20T19:05:33  START  symbol=APP agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-20T19:05:33  CONFIG sha=dc1a65624670 git=fca6c00 gaps=0
+2026-12-20T19:06:06  DONE   sector_researcher  33.0s
+2026-12-20T19:06:23  DONE   macro_researcher  49.6s
+2026-12-20T19:06:26  DONE   growth_researcher  52.8s
+2026-12-20T19:06:28  DONE   fin_risk_analyst  54.9s
+2026-12-20T19:06:30  DONE   value_researcher  56.5s
+2026-12-20T19:06:33  DONE   geo_legal_researcher  60.0s
+2026-12-20T19:06:56  DONE   alt_data_analyst  26.0s
+2026-12-20T19:07:13  DONE   quant_analyst  49.7s
+2026-12-20T19:07:20  DONE   nonfin_risk_analyst  73.4s
+2026-12-20T19:07:21  DONE   short_analyst  54.4s
+2026-12-20T19:07:35  DONE   esg_analyst  66.9s
+2026-12-20T19:08:28  DONE   portfolio_strategist  52.9s
+2026-12-20T19:09:00  DONE   head_of_research  31.7s
+2026-12-20T19:09:00  END    elapsed=206.5s failures=none
