@@ -1,0 +1,16 @@
+2026-12-20T22:20:51  START  symbol=SNDK agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-20T22:20:52  CONFIG sha=dc1a65624670 git=fca6c00 gaps=0
+2026-12-20T22:21:30  DONE   sector_researcher  38.0s
+2026-12-20T22:21:34  DONE   value_researcher  41.9s
+2026-12-20T22:21:42  DONE   geo_legal_researcher  50.1s
+2026-12-20T22:21:53  DONE   macro_researcher  60.6s
+2026-12-20T22:21:53  DONE   growth_researcher  61.5s
+2026-12-20T22:22:07  DONE   fin_risk_analyst  74.6s
+2026-12-20T22:22:12  DONE   nonfin_risk_analyst  42.4s
+2026-12-20T22:22:22  DONE   quant_analyst  48.1s
+2026-12-20T22:22:32  DONE   alt_data_analyst  38.5s
+2026-12-20T22:23:27  DONE   esg_analyst  94.1s
+2026-12-20T22:23:33  DONE   short_analyst  111.2s
+2026-12-20T22:24:23  DONE   portfolio_strategist  49.5s
+2026-12-20T22:24:57  DONE   head_of_research  34.4s
+2026-12-20T22:24:57  END    elapsed=245.3s failures=none
