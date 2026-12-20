@@ -1,0 +1,16 @@
+2026-12-20T19:11:32  START  symbol=NKE agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-20T19:11:33  CONFIG sha=dc1a65624670 git=fca6c00 gaps=0
+2026-12-20T19:12:16  DONE   sector_researcher  43.4s
+2026-12-20T19:12:20  DONE   value_researcher  47.0s
+2026-12-20T19:12:28  DONE   macro_researcher  55.0s
+2026-12-20T19:12:31  DONE   growth_researcher  58.3s
+2026-12-20T19:12:33  DONE   fin_risk_analyst  60.6s
+2026-12-20T19:13:13  DONE   quant_analyst  53.0s
+2026-12-20T19:13:22  DONE   short_analyst  54.4s
+2026-12-20T19:13:33  DONE   nonfin_risk_analyst  77.0s
+2026-12-20T19:13:40  DONE   esg_analyst  69.0s
+2026-12-20T19:13:44  DONE   alt_data_analyst  70.4s
+2026-12-20T19:13:55  DONE   geo_legal_researcher  141.9s
+2026-12-20T19:14:21  DONE   portfolio_strategist  26.6s
+2026-12-20T19:15:04  DONE   head_of_research  42.9s
+2026-12-20T19:15:04  END    elapsed=211.5s failures=none
