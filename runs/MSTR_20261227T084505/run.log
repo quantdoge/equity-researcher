@@ -1,0 +1,16 @@
+2026-12-27T08:45:05  START  symbol=MSTR agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-27T08:45:06  CONFIG sha=dc1a65624670 git=77ed101 gaps=0
+2026-12-27T08:45:55  DONE   geo_legal_researcher  49.2s
+2026-12-27T08:45:56  DONE   macro_researcher  50.7s
+2026-12-27T08:46:00  DONE   fin_risk_analyst  54.1s
+2026-12-27T08:46:00  DONE   growth_researcher  54.8s
+2026-12-27T08:46:03  DONE   sector_researcher  57.9s
+2026-12-27T08:46:17  DONE   value_researcher  71.8s
+2026-12-27T08:46:36  DONE   nonfin_risk_analyst  41.2s
+2026-12-27T08:46:46  DONE   quant_analyst  50.1s
+2026-12-27T08:46:52  DONE   esg_analyst  51.8s
+2026-12-27T08:46:59  DONE   alt_data_analyst  55.3s
+2026-12-27T08:47:20  DONE   short_analyst  80.7s
+2026-12-27T08:47:47  DONE   portfolio_strategist  26.9s
+2026-12-27T08:48:16  DONE   head_of_research  28.6s
+2026-12-27T08:48:16  END    elapsed=190.4s failures=none
