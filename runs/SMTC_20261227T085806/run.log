@@ -1,0 +1,16 @@
+2026-12-27T08:58:06  START  symbol=SMTC agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-27T08:58:06  CONFIG sha=dc1a65624670 git=77ed101 gaps=0
+2026-12-27T08:58:41  DONE   sector_researcher  34.4s
+2026-12-27T08:58:51  DONE   macro_researcher  44.9s
+2026-12-27T08:59:04  DONE   geo_legal_researcher  57.6s
+2026-12-27T08:59:15  DONE   value_researcher  68.5s
+2026-12-27T08:59:17  DONE   growth_researcher  70.0s
+2026-12-27T08:59:32  DONE   nonfin_risk_analyst  51.3s
+2026-12-27T08:59:51  DONE   alt_data_analyst  34.7s
+2026-12-27T08:59:55  DONE   quant_analyst  63.3s
+2026-12-27T09:00:05  DONE   fin_risk_analyst  118.4s
+2026-12-27T09:00:10  DONE   esg_analyst  55.1s
+2026-12-27T09:01:00  DONE   short_analyst  115.7s
+2026-12-27T09:01:35  DONE   portfolio_strategist  35.6s
+2026-12-27T09:02:10  DONE   head_of_research  34.6s
+2026-12-27T09:02:10  END    elapsed=243.5s failures=none
