@@ -1,0 +1,16 @@
+2026-12-27T09:13:29  START  symbol=NVDA agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-27T09:13:29  CONFIG sha=dc1a65624670 git=77ed101 gaps=0
+2026-12-27T09:14:11  DONE   macro_researcher  41.3s
+2026-12-27T09:14:16  DONE   sector_researcher  46.3s
+2026-12-27T09:14:30  DONE   fin_risk_analyst  60.1s
+2026-12-27T09:14:31  DONE   value_researcher  61.7s
+2026-12-27T09:14:37  DONE   quant_analyst  21.4s
+2026-12-27T09:14:51  DONE   growth_researcher  81.5s
+2026-12-27T09:15:07  DONE   nonfin_risk_analyst  56.5s
+2026-12-27T09:15:09  DONE   esg_analyst  38.0s
+2026-12-27T09:15:23  DONE   short_analyst  53.4s
+2026-12-27T09:15:26  DONE   alt_data_analyst  49.5s
+2026-12-27T09:15:44  DONE   geo_legal_researcher  134.7s
+2026-12-27T09:16:30  DONE   portfolio_strategist  46.2s
+2026-12-27T09:16:45  DONE   head_of_research  14.9s
+2026-12-27T09:16:45  END    elapsed=195.9s failures=none
