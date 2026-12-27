@@ -1,0 +1,16 @@
+2026-12-27T09:25:00  START  symbol=CLS agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-27T09:25:01  CONFIG sha=dc1a65624670 git=77ed101 gaps=0
+2026-12-27T09:25:32  DONE   sector_researcher  31.5s
+2026-12-27T09:25:34  DONE   fin_risk_analyst  33.6s
+2026-12-27T09:25:38  DONE   growth_researcher  37.5s
+2026-12-27T09:25:42  DONE   macro_researcher  41.8s
+2026-12-27T09:25:55  DONE   geo_legal_researcher  54.2s
+2026-12-27T09:26:12  DONE   value_researcher  70.9s
+2026-12-27T09:26:28  DONE   nonfin_risk_analyst  56.4s
+2026-12-27T09:26:33  DONE   short_analyst  54.8s
+2026-12-27T09:26:36  DONE   esg_analyst  53.9s
+2026-12-27T09:26:43  DONE   alt_data_analyst  47.9s
+2026-12-27T09:27:31  DONE   quant_analyst  116.9s
+2026-12-27T09:28:08  DONE   portfolio_strategist  36.9s
+2026-12-27T09:29:06  DONE   head_of_research  57.6s
+2026-12-27T09:29:06  END    elapsed=245.2s failures=none
