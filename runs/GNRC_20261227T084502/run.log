@@ -1,0 +1,16 @@
+2026-12-27T08:45:02  START  symbol=GNRC agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-27T08:45:03  CONFIG sha=dc1a65624670 git=77ed101 gaps=0
+2026-12-27T08:45:35  DONE   fin_risk_analyst  31.8s
+2026-12-27T08:46:01  DONE   geo_legal_researcher  58.3s
+2026-12-27T08:46:07  DONE   nonfin_risk_analyst  32.1s
+2026-12-27T08:46:27  DONE   quant_analyst  25.7s
+2026-12-27T08:46:30  DONE   value_researcher  87.4s
+2026-12-27T08:46:51  DONE   growth_researcher  108.4s
+2026-12-27T08:46:52  DONE   sector_researcher  108.9s
+2026-12-27T08:47:00  DONE   macro_researcher  117.4s
+2026-12-27T08:47:12  DONE   short_analyst  65.6s
+2026-12-27T08:47:14  DONE   esg_analyst  47.6s
+2026-12-27T08:47:29  DONE   alt_data_analyst  58.7s
+2026-12-27T08:48:01  DONE   portfolio_strategist  32.5s
+2026-12-27T08:48:37  DONE   head_of_research  35.3s
+2026-12-27T08:48:37  END    elapsed=214.1s failures=none
