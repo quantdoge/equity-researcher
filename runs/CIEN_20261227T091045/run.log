@@ -1,0 +1,16 @@
+2026-12-27T09:10:45  START  symbol=CIEN agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-27T09:10:46  CONFIG sha=dc1a65624670 git=77ed101 gaps=0
+2026-12-27T09:11:19  DONE   fin_risk_analyst  33.0s
+2026-12-27T09:11:23  DONE   macro_researcher  37.4s
+2026-12-27T09:11:24  DONE   sector_researcher  38.0s
+2026-12-27T09:11:35  DONE   value_researcher  49.6s
+2026-12-27T09:11:38  DONE   geo_legal_researcher  52.8s
+2026-12-27T09:11:53  DONE   quant_analyst  30.1s
+2026-12-27T09:11:58  DONE   alt_data_analyst  20.0s
+2026-12-27T09:12:00  DONE   growth_researcher  74.0s
+2026-12-27T09:12:19  DONE   esg_analyst  44.0s
+2026-12-27T09:12:25  DONE   nonfin_risk_analyst  66.7s
+2026-12-27T09:12:47  DONE   short_analyst  83.6s
+2026-12-27T09:13:14  DONE   portfolio_strategist  26.6s
+2026-12-27T09:13:40  DONE   head_of_research  25.9s
+2026-12-27T09:13:40  END    elapsed=174.1s failures=none
