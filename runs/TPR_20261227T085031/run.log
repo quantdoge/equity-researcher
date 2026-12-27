@@ -1,0 +1,16 @@
+2026-12-27T08:50:31  START  symbol=TPR agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-27T08:50:32  CONFIG sha=dc1a65624670 git=77ed101 gaps=0
+2026-12-27T08:51:13  DONE   macro_researcher  41.7s
+2026-12-27T08:51:14  DONE   geo_legal_researcher  42.3s
+2026-12-27T08:51:22  DONE   fin_risk_analyst  50.5s
+2026-12-27T08:51:27  DONE   sector_researcher  55.1s
+2026-12-27T08:51:50  DONE   quant_analyst  35.7s
+2026-12-27T08:52:13  DONE   nonfin_risk_analyst  59.1s
+2026-12-27T08:52:15  DONE   growth_researcher  103.1s
+2026-12-27T08:52:26  DONE   value_researcher  114.3s
+2026-12-27T08:52:31  DONE   short_analyst  68.3s
+2026-12-27T08:52:35  DONE   alt_data_analyst  45.6s
+2026-12-27T08:54:27  DONE   esg_analyst  180.4s
+2026-12-27T08:55:11  DONE   portfolio_strategist  44.3s
+2026-12-27T08:55:23  DONE   head_of_research  11.8s
+2026-12-27T08:55:23  END    elapsed=291.6s failures=none
