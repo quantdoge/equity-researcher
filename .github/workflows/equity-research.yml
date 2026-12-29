@@ -37,20 +37,20 @@ jobs:
       max-parallel: 2         # sequential — also keeps OpenRouter rate limits in check
       matrix:
         ticker:
-          - MSTR
-          - GNRC
-          - TPR
-          - U
-          - LVS
-          - SMTC
-          - TSEM
-          - CRDO
+          - ASML
+          - DLTR
+          - LRCX
+          - BSP
+          - GFS
+          - QNT
+          - MRNA
+          - CBRS
+          - ASTS
+          - IONQ
+          - DG
           - TER
-          - CIEN
-          - NVDA
-          - ALNY
-          - RIVN
-          - CLS
+          - TXRH
+          - SNY
        
 
     steps:
