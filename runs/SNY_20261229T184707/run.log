@@ -1,0 +1,16 @@
+2026-12-29T18:47:07  START  symbol=SNY agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-29T18:47:08  CONFIG sha=dc1a65624670 git=fd7863c gaps=0
+2026-12-29T18:47:43  DONE   macro_researcher  35.7s
+2026-12-29T18:48:02  DONE   sector_researcher  54.2s
+2026-12-29T18:48:14  DONE   quant_analyst  12.7s
+2026-12-29T18:48:19  DONE   geo_legal_researcher  71.2s
+2026-12-29T18:48:22  DONE   fin_risk_analyst  74.2s
+2026-12-29T18:48:26  DONE   growth_researcher  78.0s
+2026-12-29T18:48:33  DONE   value_researcher  84.9s
+2026-12-29T18:48:59  DONE   alt_data_analyst  36.6s
+2026-12-29T18:49:16  DONE   esg_analyst  57.3s
+2026-12-29T18:49:17  DONE   nonfin_risk_analyst  93.4s
+2026-12-29T18:50:33  DONE   short_analyst  138.3s
+2026-12-29T18:51:20  DONE   portfolio_strategist  46.8s
+2026-12-29T18:51:44  DONE   head_of_research  24.4s
+2026-12-29T18:51:44  END    elapsed=276.4s failures=none
