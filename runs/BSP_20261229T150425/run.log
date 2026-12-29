@@ -1,0 +1,16 @@
+2026-12-29T15:04:25  START  symbol=BSP agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-29T15:04:26  CONFIG sha=dc1a65624670 git=fd7863c gaps=0
+2026-12-29T15:04:51  DONE   sector_researcher  25.8s
+2026-12-29T15:05:16  DONE   macro_researcher  50.3s
+2026-12-29T15:05:23  DONE   fin_risk_analyst  56.8s
+2026-12-29T15:05:33  DONE   geo_legal_researcher  67.2s
+2026-12-29T15:05:35  DONE   growth_researcher  68.8s
+2026-12-29T15:05:59  DONE   quant_analyst  43.2s
+2026-12-29T15:06:12  DONE   nonfin_risk_analyst  80.6s
+2026-12-29T15:06:19  DONE   alt_data_analyst  44.0s
+2026-12-29T15:06:19  DONE   value_researcher  113.0s
+2026-12-29T15:06:24  DONE   short_analyst  61.6s
+2026-12-29T15:06:31  DONE   esg_analyst  58.1s
+2026-12-29T15:07:28  DONE   portfolio_strategist  56.9s
+2026-12-29T15:08:10  DONE   head_of_research  42.3s
+2026-12-29T15:08:10  END    elapsed=224.5s failures=none
