@@ -1,0 +1,16 @@
+2026-12-29T14:58:02  START  symbol=ASML agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-29T14:58:03  CONFIG sha=dc1a65624670 git=fd7863c gaps=0
+2026-12-29T14:58:42  DONE   geo_legal_researcher  39.6s
+2026-12-29T14:58:47  DONE   sector_researcher  44.0s
+2026-12-29T14:58:50  DONE   growth_researcher  47.6s
+2026-12-29T14:58:57  DONE   macro_researcher  54.7s
+2026-12-29T14:59:05  DONE   fin_risk_analyst  62.0s
+2026-12-29T14:59:21  DONE   value_researcher  78.1s
+2026-12-29T14:59:29  DONE   quant_analyst  42.1s
+2026-12-29T14:59:34  DONE   alt_data_analyst  29.3s
+2026-12-29T14:59:36  DONE   short_analyst  45.7s
+2026-12-29T14:59:47  DONE   nonfin_risk_analyst  64.8s
+2026-12-29T15:00:19  DONE   esg_analyst  81.5s
+2026-12-29T15:01:07  DONE   portfolio_strategist  48.6s
+2026-12-29T15:01:36  DONE   head_of_research  28.5s
+2026-12-29T15:01:36  END    elapsed=213.4s failures=none
