@@ -1,0 +1,16 @@
+2026-12-29T15:45:00  START  symbol=DG agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-29T15:45:01  CONFIG sha=dc1a65624670 git=fd7863c gaps=0
+2026-12-29T15:45:35  DONE   macro_researcher  34.5s
+2026-12-29T15:45:46  DONE   growth_researcher  44.8s
+2026-12-29T15:45:46  DONE   fin_risk_analyst  45.2s
+2026-12-29T15:45:54  DONE   geo_legal_researcher  52.8s
+2026-12-29T15:46:25  DONE   value_researcher  84.2s
+2026-12-29T15:46:30  DONE   quant_analyst  44.0s
+2026-12-29T15:46:35  DONE   nonfin_risk_analyst  59.4s
+2026-12-29T15:47:11  DONE   alt_data_analyst  46.2s
+2026-12-29T15:47:14  DONE   sector_researcher  133.8s
+2026-12-29T15:47:31  DONE   esg_analyst  97.5s
+2026-12-29T15:47:33  DONE   short_analyst  106.5s
+2026-12-29T15:47:59  DONE   portfolio_strategist  26.7s
+2026-12-29T15:48:24  DONE   head_of_research  24.6s
+2026-12-29T15:48:24  END    elapsed=203.2s failures=none
