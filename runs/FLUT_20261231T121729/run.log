@@ -1,0 +1,16 @@
+2026-12-31T12:17:29  START  symbol=FLUT agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-31T12:17:29  CONFIG sha=dc1a65624670 git=89935c2 gaps=0
+2026-12-31T12:17:58  DONE   macro_researcher  28.3s
+2026-12-31T12:18:15  DONE   sector_researcher  46.3s
+2026-12-31T12:18:23  DONE   geo_legal_researcher  53.3s
+2026-12-31T12:18:23  DONE   growth_researcher  54.2s
+2026-12-31T12:18:29  DONE   nonfin_risk_analyst  31.8s
+2026-12-31T12:18:35  DONE   fin_risk_analyst  65.4s
+2026-12-31T12:18:37  DONE   value_researcher  67.6s
+2026-12-31T12:18:53  DONE   quant_analyst  37.8s
+2026-12-31T12:19:09  DONE   alt_data_analyst  39.2s
+2026-12-31T12:19:27  DONE   esg_analyst  63.9s
+2026-12-31T12:19:44  DONE   short_analyst  81.6s
+2026-12-31T12:20:10  DONE   portfolio_strategist  26.4s
+2026-12-31T12:21:31  DONE   head_of_research  80.9s
+2026-12-31T12:21:31  END    elapsed=242.2s failures=none
