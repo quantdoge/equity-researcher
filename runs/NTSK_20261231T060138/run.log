@@ -1,0 +1,16 @@
+2026-12-31T06:01:38  START  symbol=NTSK agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-31T06:01:39  CONFIG sha=dc1a65624670 git=89935c2 gaps=0
+2026-12-31T06:02:11  DONE   sector_researcher  32.5s
+2026-12-31T06:02:28  DONE   geo_legal_researcher  49.0s
+2026-12-31T06:02:38  DONE   fin_risk_analyst  58.9s
+2026-12-31T06:02:39  DONE   macro_researcher  60.5s
+2026-12-31T06:02:53  DONE   nonfin_risk_analyst  41.9s
+2026-12-31T06:02:56  DONE   growth_researcher  76.5s
+2026-12-31T06:03:25  DONE   quant_analyst  57.5s
+2026-12-31T06:03:33  DONE   value_researcher  113.8s
+2026-12-31T06:03:39  DONE   esg_analyst  59.1s
+2026-12-31T06:03:41  DONE   alt_data_analyst  47.3s
+2026-12-31T06:04:38  DONE   short_analyst  119.6s
+2026-12-31T06:05:17  DONE   portfolio_strategist  39.4s
+2026-12-31T06:06:00  DONE   head_of_research  42.7s
+2026-12-31T06:06:00  END    elapsed=260.9s failures=none
