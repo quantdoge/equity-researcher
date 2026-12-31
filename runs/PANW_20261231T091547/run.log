@@ -1,0 +1,16 @@
+2026-12-31T09:15:47  START  symbol=PANW agents=all concurrency=6 skip_synthesis=False timeout=None
+2026-12-31T09:15:48  CONFIG sha=dc1a65624670 git=89935c2 gaps=0
+2026-12-31T09:16:21  DONE   sector_researcher  33.0s
+2026-12-31T09:16:32  DONE   value_researcher  44.1s
+2026-12-31T09:16:36  DONE   growth_researcher  47.6s
+2026-12-31T09:16:40  DONE   fin_risk_analyst  51.5s
+2026-12-31T09:16:40  DONE   macro_researcher  51.7s
+2026-12-31T09:17:10  DONE   quant_analyst  37.9s
+2026-12-31T09:17:13  DONE   short_analyst  37.2s
+2026-12-31T09:17:13  DONE   nonfin_risk_analyst  52.3s
+2026-12-31T09:17:18  DONE   alt_data_analyst  38.3s
+2026-12-31T09:17:59  DONE   esg_analyst  78.9s
+2026-12-31T09:18:04  DONE   geo_legal_researcher  136.4s
+2026-12-31T09:18:22  DONE   portfolio_strategist  17.3s
+2026-12-31T09:18:55  DONE   head_of_research  33.4s
+2026-12-31T09:18:55  END    elapsed=187.1s failures=none
